@@ -1,0 +1,16 @@
+{
+  "name": "smart-video-bridge",
+  "version": "1.0.0",
+  "description": "Telegram WhatsApp Bridge on Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.5.0",
+    "telegraf": "^4.16.3",
+    "pino": "^9.0.0",
+    "@hapi/boom": "^10.0.1",
+    "express": "^4.19.2"
+  }
+}
